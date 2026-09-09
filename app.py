@@ -846,6 +846,7 @@ calendar_layout = st.radio(
     "Calendar layout",
     options=("Month", "Week", "Year", "List"),
     horizontal=True,
+    index = 2,
     help="Changing the layout resizes the calendar to show the complete view.",
 )
 
